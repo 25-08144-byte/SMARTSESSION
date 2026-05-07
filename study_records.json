@@ -1,0 +1,50 @@
+[
+    {
+        "subject": "ACP",
+        "time": 25,
+        "focus": 4,
+        "difficulty": 5,
+        "result": "Average",
+        "score": 5
+    },
+    {
+        "subject": "INTEG CAL",
+        "time": 60,
+        "focus": 3,
+        "difficulty": 5,
+        "result": "Good",
+        "score": 7
+    },
+    {
+        "subject": "CONTEMPO",
+        "time": 25,
+        "focus": 5,
+        "difficulty": 2,
+        "result": "Excellent",
+        "score": 10
+    },
+    {
+        "subject": "DSA",
+        "time": 45,
+        "focus": 3,
+        "difficulty": 5,
+        "result": "Average",
+        "score": 5
+    },
+    {
+        "subject": "PATHFIT",
+        "time": 45,
+        "focus": 1,
+        "difficulty": 5,
+        "result": "Needs Improvement",
+        "score": 1
+    },
+    {
+        "subject": "CONTEMPO",
+        "time": 25,
+        "focus": 3,
+        "difficulty": 3,
+        "result": "Average",
+        "score": 5
+    }
+]
